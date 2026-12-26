@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
@@ -11,24 +11,21 @@
 </head>
 
 <body>
-
-
-<a href="./apps/views/forms/administration.html">Liens catalogue</a>
-
     <div class="mainContainer">
         <div class="responsable">
-            <p class="nom-acceuil">Le catalogue des Petis Riens</p>
-                <img class="avatar" src="./public/assets/img/petit_rien.jpg" alt="">
+            <p class="nom-accueil">Le catalogue des Petits Riens</p>
+            <img class="avatar" src="./public/assets/img/petit_rien.jpg" alt="Logo des Petits Riens">
             <form action="index.php" method="POST" class="login">
-                <label class="center" for="">Utilisateurs</label>
-                <input type="text" class="conex" id="username">
-                <label class="center" for="">Mots de passe</label>
-                <input type="password" class="conex" id="password">
+                <label class="center" for="username">Utilisateur</label>
+                <input type="text" class="conex" id="username" name="username" required>
+
+                <label class="center" for="password">Mot de passe</label>
+                <input type="password" class="conex" id="password" name="password" required>
+
                 <input type="submit" class="button" value="Connexion" id="button">
             </form>
         </div>
     </div>
-
 </body>
 
 </html>
